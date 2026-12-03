@@ -2,6 +2,7 @@
 title: "The Monthly Payment Is the Least Honest Number on the Sheet"
 date: 2026-12-04
 categories: [Car Finance]
+image: /assets/images/car-finance.jpg
 excerpt: "A decade in the auto trade taught me one rule: always ask for the total cost of credit, never just the monthly payment."
 ---
 
