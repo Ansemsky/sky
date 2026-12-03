@@ -9,6 +9,21 @@ I'm Andrew Young — 安德鲁·杨. I spent years living and working in China i
 
 A decade on the sales floor teaches you things no brochure will. How a monthly payment can hide the real cost of a loan. Why the cheapest car on the lot is sometimes the most expensive one to own. How a deal actually turns — on trust, timing, and arithmetic, in that order.
 
+## The short timeline
+
+- **2010s — the sales floor.** Years in China's auto trade: showrooms,
+  financing desks, and hundreds of buyers working through the biggest
+  purchase of their lives. This is where I learned how car money really
+  works — and how easily it can be made to look simpler than it is.
+- **The EV years.** Watched China's new-energy market go from curiosity to
+  default at a speed that made quarterly maps obsolete: charging networks,
+  battery prices, and a generation of buyers who cross-shop charging apps
+  the way earlier generations compared engines.
+- **Now — Los Angeles.** Back in California, reading the same transition
+  from the other side of the Pacific: slower in some ways, deeper in
+  others, and just as irreversible. I write about what the two markets
+  teach each other.
+
 This site is where I write it down:
 
 - **EV Scene** — the electric shift, from charging deserts to parking lots that tell the story.
