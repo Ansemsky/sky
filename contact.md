@@ -7,6 +7,20 @@ permalink: /contact/
 
 The fastest way to reach me is email: [hello@andrewyoung.lovie.me](mailto:hello@andrewyoung.lovie.me)
 
+## Deal Check: send me your paperwork
+
+Bought a car and not sure the numbers were honest? Shopping now and staring
+at a quote that feels slippery? Send me the deal sheet — a photo or the key
+figures (selling price, amount financed, APR, term, fees) — and I will take
+it apart line by line, the way I do in *The Sheet* series.
+
+The best submissions become articles, always anonymized: no names, no
+dealerships, no identifying details. You get a straight answer on what your
+deal really costs; other readers learn from it. That is the whole point of
+this site.
+
+Email: [hello@andrewyoung.lovie.me](mailto:hello@andrewyoung.lovie.me)
+
 Also find me here:
 
 - Instagram: [@andrewyoung.la](https://www.instagram.com/andrewyoung.la)
