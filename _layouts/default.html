@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/images/avatar.jpg' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/avatar.jpg' | relative_url }}" alt="Andrew Young" width="40" height="40">
+      <span>Andrew Young</span>
+    </a>
+    <nav>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/articles/' | relative_url }}">Articles</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <p>Andrew Young — Los Angeles · <a href="mailto:hello@andrewyoung.lovie.me">hello@andrewyoung.lovie.me</a></p>
+    <p class="social">
+      <a href="https://www.instagram.com/andrewyoung.la">Instagram</a> ·
+      <a href="https://www.tiktok.com/@andrewyoung.la">TikTok</a> ·
+      <a href="https://github.com/Ansemsky">GitHub</a> ·
+      <a href="https://t.me/ansemsky">Telegram</a>
+    </p>
+    <p class="fine">© {{ site.time | date: '%Y' }} Andrew Young. Some ties you don't cut.</p>
+  </footer>
+</body>
+</html>

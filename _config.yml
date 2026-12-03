@@ -1,0 +1,29 @@
+title: Andrew Young
+tagline: Auto trade, EVs & car finance — Los Angeles
+description: Notes on electric vehicles, car finance, road trips, and years lived and worked in China. By Andrew Young, Los Angeles.
+url: https://andrewyoung.lovie.me
+baseurl: ""
+lang: en
+author:
+  name: Andrew Young
+  email: hello@andrewyoung.lovie.me
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+
+future: true
